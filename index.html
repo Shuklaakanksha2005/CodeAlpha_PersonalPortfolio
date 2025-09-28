@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0b1c36;
+      color: #fff;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: #0d2244;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    header h1 {
+      font-size: 22px;
+      color: #00aaff;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 15px;
+    }
+    nav ul li a:hover {
+      color: #00aaff;
+    }
+    .btn {
+      background: #00aaff;
+      padding: 10px 18px;
+      border-radius: 5px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+    }
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .hero h2 {
+      font-size: 35px;
+    }
+    .hero h2 span {
+      color: #00aaff;
+    }
+    .hero p {
+      margin-top: 10px;
+      color: #ccc;
+    }
+    /* About */
+    .about-content {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      padding: 60px 20px;
+      background: #0d2244;
+    }
+    .about-img img {
+      width: 250px;
+      border-radius: 15px;
+      border: 3px solid #00aaff;
+    }
+    .about-text {
+      max-width: 400px;
+    }
+    .about-text h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+    .about-text p {
+      color: #ccc;
+      line-height: 1.6;
+    }
+    /* Skills */
+    .skills {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .skills h2 {
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+    .skill-items {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .skill {
+      background: #112b52;
+      padding: 20px 30px;
+      border-radius: 10px;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    /* Projects */
+    .projects {
+      padding: 60px 20px;
+    }
+    .projects h2 {
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+    .project-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .project {
+      background: #112b52;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+    .project img {
+      max-width: 100%;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+    /* Contact */
+    .contact {
+      background: #0d2244;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .contact h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+    form {
+      max-width: 500px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    input, textarea {
+      padding: 12px;
+      border-radius: 5px;
+      border: none;
+      outline: none;
+    }
+    textarea {
+      resize: none;
+      height: 120px;
+    }
+    button {
+      background: #00aaff;
+      color: #fff;
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #008ecc;
+    }
+    /* Footer */
+    footer {
+      background: #081528;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      color: #aaa;
+    }
+    /* Responsive */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+      nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .about-content {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="btn">Let's Talk</a>
+  </header>
+
+  <section class="hero" id="hero">
+    <h2>Hi, I'm a <span>Frontend Developer</span></h2>
+    <p>I build clean and responsive websites using HTML, CSS, JavaScript, and Git.</p>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-content">
+      <div class="about-img">
+        <img src="aka_img.jpg" alt="My Photo">
+      </div>
+      <div class="about-text">
+        <h2>About Me</h2>
+        <p>
+           Hii, I'm <strong>Akanksha</strong>, a passionate <strong>Frontend Developer</strong> and a 
+        student of <strong>Computer Science & Engineering</strong> at BBDNIIT.  
+        I enjoy building responsive, user-friendly, and creative web interfaces using HTML, CSS, JavaScript, and Git.  
+        My goal is to combine design and technology to deliver smooth digital experiences while continuously learning 
+        and growing in the field of web development.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <h2>My Skills</h2>
+    <div class="skill-items">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Git</div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>Recent Projects</h2>
+    <div class="project-list">
+      <div class="project">
+        <img src="signUp_form.png" alt="Project 1">
+        <p>I built a Signup form using HTML, CSS, and JavaScript with regex validation to check inputs like email, password, and username. </p>
+      </div>
+      <div class="project">
+        <img src="img_gallery.png" alt="Project 2">
+        <p>I made a simple responsive Image Gallery using HTML, CSS, and JavaScript that displays 15 images in a grid with captions and a lightbox view on click.</p>
+      </div>
+      <div class="project">
+        <img src="moveMate.png" alt="Project 3">
+        <p>I developed a responsive frontend website called MoveMate, designed to help people easily manage and book shifting services. The site focuses on a clean UI, smooth navigation, and accessibility across devices</p>
+      </div>
+      <div class="project">
+        <img src="airBNB.png" alt="Project 3">
+        <p>I created a frontend clone of Airbnb using HTML, CSS, and JavaScript to replicate its design and layout. The project focuses on responsive UI, smooth navigation, and modern styling.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 My Portfolio | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Simple form handling
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      let name = document.getElementById('name').value;
+      let email = document.getElementById('email').value;
+      let msg = document.getElementById('message').value;
+      
+      if(name && email && msg){
+        alert("Thank you " + name + "! Your message has been sent.");
+        this.reset();
+      } else {
+        alert("Please fill in all fields.");
+      }
+    });
+  </script>
+
+</body>
+</html>
